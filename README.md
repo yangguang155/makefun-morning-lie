@@ -44,6 +44,10 @@ of the winner were then blind-judged against the original and the
 strongest decoy; the added-detail variant above (shoes by the door,
 shirt on a chair) won round 2. See `SESSION.md` for the full record.
 
+Revision (2026-12-27, editor pass): entrypoint comment added and
+the entry re-run locally — one line, 204 characters, no trailing
+newline, text unchanged.
+
 ## License
 
 MIT — see `LICENSE`.
